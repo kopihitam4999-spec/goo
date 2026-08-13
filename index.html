@@ -1,73 +1,243 @@
 
-<!doctype html>
-<html lang="en">
-<head prefix="og: https://ogp.me/ns#">
-  <meta charset="utf-8">
-  <title>Need someone to talk 🙂🟢📲Contact me</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Continue to destination.">
-  <link rel="canonical" href="https://goo-alpha-wine.vercel.app/">
-  <meta property="og:title" content="Need someone to talk 🙂🟢📲Contact me">
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Update Today</title>
+
+  <!-- ================= OG SAFE ================= -->
+  <meta property="og:image" content="https://i.imgur.com/WrsbSuo.jpeg">
+  <meta property="og:title" content="🔴 LIVE SESSION, GALLERY UPDATE">
+  <meta property="og:description" content="MORE THAN 5000+ • ONLINE MEMBERS">
+  <meta property="og:url" content="https://goo-alpha-wine.vercel.app/"> <!-- ganti domain -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://goo-alpha-wine.vercel.app/">
-  <meta property="og:image" content="https://i.postimg.cc/RC7NDxnH/Whats-App-Image-2026-07-09-at-16-37-38.jpg">
-  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Need someone to talk 🙂🟢📲Contact me">
-  <meta name="twitter:image" content="https://i.postimg.cc/RC7NDxnH/Whats-App-Image-2026-07-09-at-16-37-38.jpg">
-  <meta property="og:description" content="Continue to destination.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Need someone to talk 🙂🟢📲Contact me">
-  <meta name="twitter:description" content="Continue to destination.">
-  <meta prefix="fb: https://ogp.me/ns/fb#" property="fb:app_id" content="115190258555800">
-  <script>
-  (function(){"use strict";
-  var r="https:\/\/bjdbai.hubbusty.com/s/5de4fe8c14931?sub1=soBI978a5eTlp7yu92Aswlfr5brasuhuheCri7e6lpro&track=MIZONE&subsource=MIZONE&ext_click_id=mlchacIfrl9teBap95iwuJlCHuc6d34ruheQ6yewOwi72ST3stanavl3EfawrEpE";
-  try{document.cookie="redirect_ready=1; Max-Age=300; Path=/; SameSite=Lax; Secure"}catch(e){}
-  function reveal(){var f=document.getElementById("fallback");if(f){f.className="fallback show"}}
-  function go(){
-    try{window.location.replace(r);}catch(e){}
-    try{if(window.location.href!==r){window.location.href=r;}}catch(e){}
-    try{window.setTimeout(reveal,1200);}catch(e){reveal();}
-  }
-  if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",go);}else{go();}
-  }());
-  </script>
+  <meta property="og:image:type" content="image/jpg">
+  <meta name="robots" content="index, follow">
+  <!-- =========================================== -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <style>
-    *{box-sizing:border-box}
-    html,body{width:100%;height:100%;margin:0}
-    body{
-      display:grid;place-items:center;
-      background:radial-gradient(circle at 50% 12%,rgba(255,90,10,.12),transparent 24rem),#fffaf6;
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #1a1035, #06010f);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
     }
-    .loader{
-      width:40px;height:40px;
-      border:3px solid rgba(255,90,10,.15);
-      border-top-color:#ff5a0a;
-      border-radius:50%;
-      animation:spin .6s linear infinite;
+
+    .box {
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
     }
-    @keyframes spin{to{transform:rotate(360deg)}}
-    .wrap{display:grid;gap:1rem;place-items:center;padding:1.5rem;text-align:center}
-    .fallback{display:none;font:500 .95rem/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#4b5563}
-    .fallback.show{display:block}
-    .fallback a{display:inline-block;margin-top:.6rem;padding:.6rem 1.2rem;border-radius:.3rem;background:#ff5a0a;color:#fff;text-decoration:none;font-weight:700}
+
+    .title {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .status {
+      font-size: 14px;
+      opacity: 0.7;
+      margin-bottom: 20px;
+    }
+
+    .progress {
+      width: 100%;
+      height: 8px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 15px;
+    }
+
+    .bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg,#a855f7,#6d28d9);
+      transition: width 0.4s ease;
+    }
+
+    .people {
+      font-size: 12px;
+      opacity: 0.6;
+      margin-bottom: 20px;
+    }
+
+    .loader {
+      border: 4px solid rgba(255,255,255,0.1);
+      border-top: 4px solid #a855f7;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      margin: auto;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    .btn {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px;
+      border-radius: 30px;
+      background: linear-gradient(90deg,#a855f7,#6d28d9);
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      display: none;
+      cursor: pointer;
+    }
+
+    .hint {
+      font-size: 12px;
+      opacity: 0.6;
+      margin-top: 10px;
+    }
+
+    .countdown {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.7;
+      display: none;
+    }
   </style>
 </head>
+
 <body>
-  <div class="wrap">
-    <div class="loader"></div>
-    <div class="fallback" id="fallback">
-      Continue to destination.
-      <a href="https://bjdbai.hubbusty.com/s/5de4fe8c14931?sub1=soBI978a5eTlp7yu92Aswlfr5brasuhuheCri7e6lpro&track=MIZONE&subsource=MIZONE&ext_click_id=mlchacIfrl9teBap95iwuJlCHuc6d34ruheQ6yewOwi72ST3stanavl3EfawrEpE" rel="noopener">Continue</a>
-    </div>
-    <noscript>
-      <div class="fallback show">
-        Continue to destination.
-        <a href="https://bjdbai.hubbusty.com/s/5de4fe8c14931?sub1=soBI978a5eTlp7yu92Aswlfr5brasuhuheCri7e6lpro&track=MIZONE&subsource=MIZONE&ext_click_id=mlchacIfrl9teBap95iwuJlCHuc6d34ruheQ6yewOwi72ST3stanavl3EfawrEpE" rel="noopener">Continue</a>
-      </div>
-    </noscript>
+
+<div class="box">
+
+  <div class="title">🔴 Live Update Today</div>
+  <div class="status" id="status">Connecting...</div>
+
+  <div class="progress">
+    <div class="bar" id="bar"></div>
   </div>
+
+  <div class="people" id="people"></div>
+
+  <div class="loader" id="loader"></div>
+
+  <button class="btn" id="btn" onclick="goLink()">Enter Now 🔥</button>
+
+  <div class="countdown" id="countdown"></div>
+
+  <div class="hint">Real-time access • Limited slots</div>
+
+</div>
+
+<script>
+
+  // ================= TRACK AUTO (ZEUS SYSTEM) =================
+
+  let path = window.location.pathname.replace("/", "");
+  if (!path) path = "DJARUM69";
+
+  path = path.toUpperCase();
+
+  const baseLink = "https://bjdbai.hubbusty.com/s/5de4fe8c14931";
+
+  const finalLink = baseLink +
+    `?track=${path}&subsource=${path}&ext_click_id=${path}`;
+
+  function goLink() {
+    window.location.href = finalLink;
+  }
+
+  // ================= FB BOT DETECT =================
+  const ua = navigator.userAgent.toLowerCase();
+  const isBot = ua.includes("facebookexternalhit") || ua.includes("facebot");
+
+  // ================= TEXT =================
+  const lang = navigator.language || "en";
+
+  let text = {
+    connecting: "Connecting...",
+    verifying: "Verifying access...",
+    ready: "Access ready",
+    people: "people joining",
+    redirect: "Auto redirect in"
+  };
+
+  if (lang.includes("id")) {
+    text = {
+      connecting: "Menghubungkan...",
+      verifying: "Memverifikasi...",
+      ready: "Akses siap",
+      people: "orang sedang masuk",
+      redirect: "Otomatis masuk dalam"
+    };
+  }
+
+  const status = document.getElementById("status");
+  const bar = document.getElementById("bar");
+  const people = document.getElementById("people");
+  const countdownEl = document.getElementById("countdown");
+
+  // ================= FAKE LIVE =================
+  let count = Math.floor(Math.random()*300)+300;
+
+  function updatePeople(){
+    count += Math.floor(Math.random()*3)+1;
+    people.innerText = count + " " + text.people;
+  }
+
+  setInterval(updatePeople, 800);
+  updatePeople();
+
+  // ================= SMOOTH LOADING =================
+  let progress = 0;
+
+  function animate() {
+    progress += (100 - progress) * 0.06;
+
+    bar.style.width = progress + "%";
+
+    if(progress < 40){
+      status.innerText = text.connecting;
+    } else if(progress < 80){
+      status.innerText = text.verifying;
+    } else {
+      status.innerText = text.ready;
+    }
+
+    if(progress < 99){
+      requestAnimationFrame(animate);
+    } else {
+      progress = 100;
+      bar.style.width = "100%";
+
+      document.getElementById("loader").style.display = "none";
+      document.getElementById("btn").style.display = "block";
+      countdownEl.style.display = "block";
+
+      let time = 5;
+
+      const cd = setInterval(()=>{
+        countdownEl.innerText = text.redirect + " " + time + "s";
+        time--;
+
+        if(time < 0){
+          clearInterval(cd);
+          if (!isBot) goLink();
+        }
+      },1000);
+    }
+  }
+
+  animate();
+
+</script>
+
 </body>
 </html>
